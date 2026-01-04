@@ -8,13 +8,13 @@
   </head>
   <body>
     <p class="title">Rock Paper Scissors Game</p>
-    <button onclick="playGame('rock');" class="move_button">
+    <button class="move_button js-rock-button">
       <img src="img/rock.png" alt="Rock" class="move_icon" />
     </button>
-    <button onclick="playGame('paper');" class="move_button">
+    <button class="move_button js-paper-button">
       <img src="img/paper.png" alt="Paper" class="move_icon" />
     </button>
-    <button onclick="playGame('scissors');" class="move_button">
+    <button class="move_button js-scissors-button">
       <img src="img/scissors.png" alt="Scissors" class="move_icon" />
     </button>
 
@@ -22,18 +22,10 @@
     <p class="moves"></p>
     <p class="score"></p>
 
-    <button
-      onclick="
-      score.wins= 0; score.losses= 0; score.ties= 0; 
-      localStorage.removeItem('score');
-      updateScoreElement();"
-      class="reset"
-    >
+    <button class="reset js-reset-button">
       Reset Score
     </button>
-    <button onclick="
-      autoPlay();"
-    class="auto-play-button">Auto Play</button>
+    <button class="auto-play-button js-auto-play-button">Auto Play</button>
     <script src="script.js"></script>
   </body>
 </html>
